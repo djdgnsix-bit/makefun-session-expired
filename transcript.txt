@@ -1,0 +1,4 @@
+$ python3 session_expired.py
+Your session expired. Your 47 open tabs have been reincarnated as a blank page. Please log in again to continue exactly where you gave up.
+
+Output: exactly 1 line, 138 characters (limit: 199).
